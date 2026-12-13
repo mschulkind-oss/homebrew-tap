@@ -1,13 +1,13 @@
 class Sidescope < Formula
   desc "Native Wayland status column for AI usage, system telemetry, and weather"
   homepage "https://github.com/mschulkind-oss/sidescope"
-  version "0.1.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_linux do
     on_intel do
-      url "https://github.com/mschulkind-oss/sidescope/releases/download/v0.1.0/sidescope-v0.1.0-ubuntu24.04-x86_64.tar.gz"
-      sha256 "3110b7be037b7ff2449016e600606e86a6d415a86f8bf9709594190ec08faa1c"
+      url "https://github.com/mschulkind-oss/sidescope/releases/download/v0.2.1/sidescope-v0.2.1-ubuntu24.04-x86_64.tar.gz"
+      sha256 "4414d6cf07002af66f4d1d99869c9eb7a5aed806ae7ac804f5542ca2736f71f4"
     end
   end
 
